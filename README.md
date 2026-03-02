@@ -14,4 +14,4 @@ O que vai ter no projeto?
 
 ## Saída
 
-Ao final deve se exibir uma mensagem "O herói tem de saldo de **{saldoVitorias}** e está no nível **{nivel}**
+Ao final deve se exibir uma mensagem "O herói tem de saldo de **{saldoVitorias}** e está no nível **{rank}**
